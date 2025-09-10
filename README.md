@@ -2,7 +2,7 @@
 
 This script (genus.py) computes the genus of an embedding of a traceable graph from its chords (edges not on the fixed Hamiltonian path). It can also produce genus-by-position along the Hamiltonian path. Two implementations are provided (boundary-walk and cached) that agree in results and differ only in speed.
 
-- [Mathematical Background (HTML)](mathematical_background.html)
+- [Mathematical Background (HTML)](https://mariamarchwicka.github.io/genus/mathematical_background.html)
 - [Input format](#input-format)
 - [Setup](#setup)
 - [Usage](#usage)
